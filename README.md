@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi all, I'm GentleMaple91 🌌
 
-<!--
-**GentleMaple91/GentleMaple91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building cool things on the internet. Mobile developer.
 
-Here are some ideas to get you started:
+### Away from the keyboard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Into espresso and kernel hacking
+- Trying to keep the plants alive
+
+### Interests
+
+- debugging
+- side projects
+- CSS
+
+### Tech I use
+
+- `Python & SQL`
+- `Elixir`
+- `Bash`
+- `Python & Flask`
+- `C++`
+- `Rust & WebAssembly`
+
+### Who am I
+
+- 🎯 Interested in debugging and side projects
+- 💬 Ask me about type systems
+
+### Right now
+
+- 🧪 Exploring Python
+- 🔨 Building a browser extension
+- 📚 Learning Rust and Ruby
